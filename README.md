@@ -2,8 +2,7 @@
 
 Data archive for the paper
 
-> Sweta, A. Chougule, A. K. S. V., and R. Solium, "Revisiting Quantum Autoencoders: How Close Do Trained
-> Circuits Get to the Compression Limit?", Symposium on Quantum Science and Technology (SQST), COMSNETS 2027.
+> Sweta, A. Chougule, K. S. V. Anurag, and R. Solium, "Revisiting Quantum Autoencoders: How Close Do Trained Circuits Get to the Compression Limit?", Symposium on Quantum Science and Technology (SQST), COMSNETS 2027.
 
 The archive holds the input ground states and Hamiltonians, the dataset spectra and pairwise
 fidelities, and the trained-circuit results behind Table I and Figs. 1–3, together with run logs and
