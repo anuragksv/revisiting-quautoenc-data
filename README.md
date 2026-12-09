@@ -4,13 +4,21 @@ Data archive for the paper
 
 > Sweta, A. Chougule, K. S. V. Anurag, and R. Solium, "Revisiting Quantum Autoencoders: How Close Do Trained Circuits Get to the Compression Limit?", Symposium on Quantum Science and Technology (SQST), COMSNETS 2027.
 
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24993493.svg)](https://doi.org/10.5281/zenodo.24993493)
+
+**Dataset DOI (Version 1.0.0):** https://doi.org/10.5281/zenodo.24993494
+
+**Concept DOI (all versions):** https://doi.org/10.5281/zenodo.24993493
+
 The archive holds the input ground states and Hamiltonians, the dataset spectra and pairwise
 fidelities, and the trained-circuit results behind Table I and Figs. 1–3, together with run logs and
 software provenance. It contains no source code.
 
-- **Citation:** please cite the paper and this dataset. The DOI and dataset citation are on the Zenodo
-  record; `CITATION.cff` gives the same metadata.
+
+- **Citation:** Please cite both the associated paper and this dataset. For the dataset, cite: Sweta, A. Chougule, K. S. V. Anurag, and R. Solium, *Data and results for: Revisiting Quantum Autoencoders: How Close Do Trained Circuits Get to the Compression Limit?*, Zenodo, Version 1.0.0, 2026. https://doi.org/10.5281/zenodo.24993494.
 - **License:** [CC BY 4.0](LICENSE).
+
 
 ## 1. Overview
 
