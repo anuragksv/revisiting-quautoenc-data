@@ -3,10 +3,10 @@
   "title": "Data and results for: Revisiting Quantum Autoencoders: How Close Do Trained Circuits Get to the Compression Limit?",
   "version": "1.0.0",
   "creators": [
-    {"name": "Sweta", "affiliation": "Quantum Research, Wipro Innovation Network, CTO Office, Wipro Limited"},
-    {"name": "Chougule, Akanksha", "affiliation": "Quantum Research, Wipro Innovation Network, CTO Office, Wipro Limited"},
-    {"name": "K. S. V., Anurag", "affiliation": "Quantum Research, Wipro Innovation Network, CTO Office, Wipro Limited"},
-    {"name": "Solium, Raghavan", "affiliation": "Quantum Research, Wipro Innovation Network, CTO Office, Wipro Limited"}
+  {"name": "Sweta", "orcid": "0009-0004-8550-5231", "affiliation": "Quantum Research, Wipro Innovation Network, CTO Office, Wipro Limited"},
+  {"name": "Chougule, Akanksha", "orcid": "0009-0003-9140-6208", "affiliation": "Quantum Research, Wipro Innovation Network, CTO Office, Wipro Limited"},
+  {"name": "Anurag, K. S. V.", "orcid": "0000-0002-8891-3685", "affiliation": "Quantum Research, Wipro Innovation Network, CTO Office, Wipro Limited"},
+  {"name": "Solium, Raghavan", "affiliation": "Quantum Research, Wipro Innovation Network, CTO Office, Wipro Limited"}
   ],
   "description": "<p>Data archive for the paper <em>Revisiting Quantum Autoencoders: How Close Do Trained Circuits Get to the Compression Limit?</em>, Symposium on Quantum Science and Technology (SQST), COMSNETS 2027.</p><p>The quantum autoencoder of Romero et al. (2017) is revisited on four systems: the H<sub>2</sub> and H<sub>4</sub> molecules (STO-6G) and the 2&times;1 and 2&times;2 Fermi-Hubbard models. Circuits A and B are trained with L-BFGS-B from three fixed seeds and evaluated on held-out test states using trash fidelity, reconstruction fidelity and energy error. The eigenvalues of each dataset's ensemble density matrix bound the trash fidelity that any encoder can reach.</p><p>Contents (data only, no code): the 50 ground states and Hamiltonians per system with the 6/44 train/test split; ensemble spectra, pairwise-fidelity matrices, ranks and compressibility limits (Figs. 1&ndash;2); for each of the 28 system/circuit/compression-rate configurations, the trained parameters and optimisation histories of all three seeds, and for the best run the bound encoder circuit (Qiskit QPY), per-state metrics and validation report (Table I, Fig. 3); the Table I and figure files; run logs; and software provenance. README.md describes every file and maps each table and figure of the paper to its source data.</p>",
   "license": "cc-by-4.0",
