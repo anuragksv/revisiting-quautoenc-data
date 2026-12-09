@@ -1,41 +1,72 @@
+
 cff-version: 1.2.0
-message: "If you use this dataset, please cite the paper below and this dataset."
+
+message: "If you use this dataset, please cite both the dataset and the associated paper listed under preferred-citation."
+
 type: dataset
+
 title: "Data and results for: Revisiting Quantum Autoencoders: How Close Do Trained Circuits Get to the Compression Limit?"
+
 version: 1.0.0
-date-released: 2026-12-08
+
+date-released: "2026-12-09"
+
 license: CC-BY-4.0
-# doi: 10.5281/zenodo.XXXXXXX   # add after the first Zenodo release
+
+repository: "https://github.com/anuragksv/revisiting-quautoenc-data"
+
 authors:
-  - given-names: Sweta
+  - name: "Sweta"
+    orcid: "https://orcid.org/0009-0004-8550-5231"
     affiliation: "Quantum Research, Wipro Innovation Network, CTO Office, Wipro Limited"
+
   - family-names: Chougule
     given-names: Akanksha
+    orcid: "https://orcid.org/0009-0003-9140-6208"
     affiliation: "Quantum Research, Wipro Innovation Network, CTO Office, Wipro Limited"
-  - family-names: "K. S. V."
-    given-names: Anurag
+
+  - family-names: Anurag
+    given-names: "K. S. V."
+    orcid: "https://orcid.org/0000-0002-8891-3685"
     affiliation: "Quantum Research, Wipro Innovation Network, CTO Office, Wipro Limited"
+
   - family-names: Solium
     given-names: Raghavan
+    #ORCID
     affiliation: "Quantum Research, Wipro Innovation Network, CTO Office, Wipro Limited"
+
 keywords:
   - Quantum Autoencoder
   - Quantum Data Compression
   - Quantum Machine Learning
   - Fermi-Hubbard Model
   - Molecular Hamiltonians
+  - Variational Quantum Circuits
+  - Compression Limit
+
 preferred-citation:
   type: conference-paper
   title: "Revisiting Quantum Autoencoders: How Close Do Trained Circuits Get to the Compression Limit?"
+
   authors:
-    - given-names: Sweta
+    - name: "Sweta"
+      orcid: "https://orcid.org/0009-0004-8550-5231"
+
     - family-names: Chougule
       given-names: Akanksha
-    - family-names: "K. S. V."
-      given-names: Anurag
+      orcid: "https://orcid.org/0009-0003-9140-6208"
+
+    - family-names: Anurag
+      given-names: "K. S. V."
+      orcid: "https://orcid.org/0000-0002-8891-3685"
+
     - family-names: Solium
       given-names: Raghavan
+      #ORCID
+
   collection-title: "Symposium on Quantum Science and Technology (SQST), COMSNETS 2027"
+
   publisher:
     name: IEEE
+
   year: 2027
