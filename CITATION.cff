@@ -11,6 +11,13 @@ version: 1.0.0
 
 date-released: "2026-12-09"
 
+doi: "10.5281/zenodo.24993494"
+
+identifiers:
+  - description: "Concept DOI representing all versions of this dataset."
+    type: doi
+    value: "10.5281/zenodo.24993493"
+
 license: CC-BY-4.0
 
 repository: "https://github.com/anuragksv/revisiting-quautoenc-data"
