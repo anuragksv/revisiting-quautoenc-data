@@ -32,7 +32,7 @@ authors:
 
   - family-names: Solium
     given-names: Raghavan
-    #ORCID
+    orcid: "https://orcid.org/0009-0007-9913-0719"
     affiliation: "Quantum Research, Wipro Innovation Network, CTO Office, Wipro Limited"
 
 keywords:
