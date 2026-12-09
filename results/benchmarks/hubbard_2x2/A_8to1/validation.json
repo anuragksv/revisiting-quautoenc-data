@@ -1,0 +1,79 @@
+{
+  "config": {
+    "system": "hubbard_2x2",
+    "circuit": "A",
+    "compression": "8->1",
+    "n_orbitals": 8,
+    "n_latent": 1,
+    "k_trash": 7
+  },
+  "overall": "PASS",
+  "gating_checks": [
+    "input_integrity",
+    "ansatz",
+    "dual_cost",
+    "ideal_encoder",
+    "trained_vs_ideal"
+  ],
+  "information_floor_all": 2,
+  "neg_log10_energy_mae_train": 3.975636720516346,
+  "checks": {
+    "input_integrity": {
+      "pass": true,
+      "shapes_ok": true,
+      "split_ok": true,
+      "n_train": 6,
+      "n_test": 44,
+      "max_norm_err": 7.771561172376096e-16,
+      "train_grid_max_err": 0.0,
+      "test_grid_max_err": 0.0,
+      "max_state_prep_err": 3.630074344098248e-12,
+      "max_hermiticity_err": 0.0,
+      "max_ground_energy_residual": 2.0441284472975464e-11,
+      "max_N_err": 4.884981308350689e-15,
+      "max_Sz_err": 1.5579681469622136e-30,
+      "n_electrons": 4
+    },
+    "ansatz": {
+      "pass": true,
+      "unitarity_err": 5.669229250758732e-14,
+      "fast_vs_reference_err": 5.635475559608569e-16,
+      "n_params": 420,
+      "param_count_ok": true,
+      "param_min": 0.0,
+      "param_max": 12.566370614359172,
+      "bounds_ok": true,
+      "energy_reconstruction_checked": false,
+      "note": "sub-floor compression: no lossless encoder, energy reconstruction N/A"
+    },
+    "dual_cost": {
+      "pass": true,
+      "n_states": 2,
+      "c2_max_diff": 2.220446049250313e-16,
+      "c1_max_diff": 9.992007221626409e-16
+    },
+    "ideal_encoder": {
+      "pass": true,
+      "rank_all": 3,
+      "lossless_feasible": false,
+      "note": "2^n_latent < rank: no lossless encoder exists (sub-floor compression)"
+    },
+    "trained_vs_ideal": {
+      "pass": true,
+      "trained_c2_train": 0.9999858149799764,
+      "ky_fan_ceiling": 0.9999999850197191,
+      "neg_log10_1_minus_ceiling": 7.824480042832332,
+      "gap_to_ceiling": 1.4170039742689156e-05,
+      "reached_lossless": false
+    },
+    "trained_vs_paper": {
+      "pass": true,
+      "kind": "table2",
+      "paper_table2_c2": null,
+      "ours_neg_log10_1_minus_c2_train": 4.848170046817008,
+      "delta": null,
+      "verdict": "NA (extension)",
+      "informational": true
+    }
+  }
+}

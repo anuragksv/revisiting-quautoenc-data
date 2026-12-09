@@ -1,0 +1,32 @@
+{
+  "timestamp_utc": "2026-11-01T00:36:23.550488+00:00",
+  "python_version": "3.13.5",
+  "python_full_version": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:09:21) [Clang 14.0.6 ]",
+  "python_executable": "<conda_env>/bin/python",
+  "packages": {
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "qiskit": "2.5.1",
+    "qiskit-aer": "0.17.2",
+    "qiskit-nature": "0.8.0",
+    "openfermion": "1.8.1",
+    "openfermionpyscf": "0.5",
+    "pyscf": "2.14.0",
+    "matplotlib": "3.11.1",
+    "pandas": "3.0.5",
+    "PyYAML": "6.0.2",
+    "pytest": "9.1.1",
+    "ruff": "0.17.0"
+  },
+  "git_sha": "17b5b5c031b7e2b8972a72d9d2ff51f6f8c9794a",
+  "git_branch": "main",
+  "git_dirty": false,
+  "config_path": "<repo_root>/configs/default.yaml",
+  "config_sha256": "dd2920227f8b19488f47550e361469a070700319b80e9822f34084040a19874a",
+  "environment_yml": "environment.yml",
+  "oracle_status": {
+    "available": true,
+    "clean": true,
+    "porcelain": ""
+  }
+}

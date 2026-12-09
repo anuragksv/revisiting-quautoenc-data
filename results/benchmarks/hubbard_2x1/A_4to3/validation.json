@@ -1,0 +1,80 @@
+{
+  "config": {
+    "system": "hubbard_2x1",
+    "circuit": "A",
+    "compression": "4->3",
+    "n_orbitals": 4,
+    "n_latent": 3,
+    "k_trash": 1
+  },
+  "overall": "PASS",
+  "gating_checks": [
+    "input_integrity",
+    "ansatz",
+    "dual_cost",
+    "ideal_encoder",
+    "trained_vs_ideal"
+  ],
+  "information_floor_all": 1,
+  "neg_log10_energy_mae_train": 10.759776751233273,
+  "checks": {
+    "input_integrity": {
+      "pass": true,
+      "shapes_ok": true,
+      "split_ok": true,
+      "n_train": 6,
+      "n_test": 44,
+      "max_norm_err": 4.440892098500626e-16,
+      "train_grid_max_err": 0.0,
+      "test_grid_max_err": 0.0,
+      "max_state_prep_err": 1.535362579956271e-15,
+      "max_hermiticity_err": 0.0,
+      "max_ground_energy_residual": 1.1004656964352382e-15,
+      "max_N_err": 1.3322676295501878e-15,
+      "max_Sz_err": 4.403936074381888e-50,
+      "n_electrons": 2
+    },
+    "ansatz": {
+      "pass": true,
+      "unitarity_err": 8.544066528683742e-15,
+      "fast_vs_reference_err": 3.7238012298709097e-16,
+      "n_params": 90,
+      "param_count_ok": true,
+      "param_min": 2.252659454790755e-05,
+      "param_max": 12.553289619186604,
+      "bounds_ok": true,
+      "ideal_energy_reconstruction_err": 4.440892098500626e-16,
+      "energy_reconstruction_checked": true
+    },
+    "dual_cost": {
+      "pass": true,
+      "n_states": 6,
+      "c2_max_diff": 2.220446049250313e-16,
+      "c1_max_diff": 4.440892098500626e-16
+    },
+    "ideal_encoder": {
+      "pass": true,
+      "rank_all": 2,
+      "lossless_feasible": true,
+      "unitarity_err": 1.9617216573671487e-15,
+      "max_1_minus_c2": 8.881784197001252e-16
+    },
+    "trained_vs_ideal": {
+      "pass": true,
+      "trained_c2_train": 0.9999999999973711,
+      "ky_fan_ceiling": 1.0,
+      "neg_log10_1_minus_ceiling": 16.0,
+      "gap_to_ceiling": 2.628897100009908e-12,
+      "reached_lossless": true
+    },
+    "trained_vs_paper": {
+      "pass": true,
+      "kind": "table2",
+      "paper_table2_c2": 7.52,
+      "ours_neg_log10_1_minus_c2_train": 11.580226412665976,
+      "delta": 4.060226412665976,
+      "verdict": "PASS (>= paper)",
+      "informational": true
+    }
+  }
+}

@@ -1,0 +1,2 @@
+2026-11-01T12:07:06 INFO    start seed=20250217 n_params=420 maxiter=10000
+2026-11-01T12:34:12 INFO    done seed=20250217 1-C2(train)=5.821e-13 iters=400 cost-evals=406203 wall=1626.3s

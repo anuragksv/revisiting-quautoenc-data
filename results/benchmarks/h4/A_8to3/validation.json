@@ -1,0 +1,77 @@
+{
+  "config": {
+    "system": "h4",
+    "circuit": "A",
+    "compression": "8->3",
+    "n_orbitals": 8,
+    "n_latent": 3,
+    "k_trash": 5
+  },
+  "overall": "PASS",
+  "gating_checks": [
+    "input_integrity",
+    "ansatz",
+    "dual_cost",
+    "ideal_encoder",
+    "trained_vs_ideal"
+  ],
+  "information_floor_all": 3,
+  "neg_log10_energy_mae_train": 1.856378002642607,
+  "checks": {
+    "input_integrity": {
+      "pass": true,
+      "shapes_ok": true,
+      "split_ok": true,
+      "n_train": 6,
+      "n_test": 44,
+      "max_norm_err": 1.7763568394002505e-15,
+      "train_grid_max_err": 0.0,
+      "test_grid_max_err": 0.0,
+      "max_state_prep_err": 6.081729921750897e-14,
+      "max_hermiticity_err": 1.3877787807814457e-17,
+      "max_ground_energy_residual": 7.192760221318894e-15
+    },
+    "ansatz": {
+      "pass": true,
+      "unitarity_err": 6.495402633364374e-14,
+      "fast_vs_reference_err": 1.0007415106216803e-15,
+      "n_params": 420,
+      "param_count_ok": true,
+      "param_min": 0.0,
+      "param_max": 12.566370614359172,
+      "bounds_ok": true,
+      "ideal_energy_reconstruction_err": 7.771561172376096e-15,
+      "energy_reconstruction_checked": true
+    },
+    "dual_cost": {
+      "pass": true,
+      "n_states": 2,
+      "c2_max_diff": 6.661338147750939e-16,
+      "c1_max_diff": 1.3322676295501878e-15
+    },
+    "ideal_encoder": {
+      "pass": true,
+      "rank_all": 8,
+      "lossless_feasible": true,
+      "unitarity_err": 2.0661438941594064e-14,
+      "max_1_minus_c2": 3.4416913763379853e-15
+    },
+    "trained_vs_ideal": {
+      "pass": true,
+      "trained_c2_train": 0.9972831509033785,
+      "ky_fan_ceiling": 1.0000000000000007,
+      "neg_log10_1_minus_ceiling": 16.0,
+      "gap_to_ceiling": 0.002716849096622176,
+      "reached_lossless": false
+    },
+    "trained_vs_paper": {
+      "pass": true,
+      "kind": "table2",
+      "paper_table2_c2": null,
+      "ours_neg_log10_1_minus_c2_train": 2.5659344831590727,
+      "delta": null,
+      "verdict": "NA (extension)",
+      "informational": true
+    }
+  }
+}

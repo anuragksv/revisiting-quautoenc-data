@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the paper below and this dataset."
+type: dataset
+title: "Data and results for: Revisiting Quantum Autoencoders: How Close Do Trained Circuits Get to the Compression Limit?"
+version: 1.0.0
+date-released: 2026-12-08
+license: CC-BY-4.0
+# doi: 10.5281/zenodo.XXXXXXX   # add after the first Zenodo release
+authors:
+  - given-names: Sweta
+    affiliation: "Quantum Research, Wipro Innovation Network, CTO Office, Wipro Limited"
+  - family-names: Chougule
+    given-names: Akanksha
+    affiliation: "Quantum Research, Wipro Innovation Network, CTO Office, Wipro Limited"
+  - family-names: "K. S. V."
+    given-names: Anurag
+    affiliation: "Quantum Research, Wipro Innovation Network, CTO Office, Wipro Limited"
+  - family-names: Solium
+    given-names: Raghavan
+    affiliation: "Quantum Research, Wipro Innovation Network, CTO Office, Wipro Limited"
+keywords:
+  - Quantum Autoencoder
+  - Quantum Data Compression
+  - Quantum Machine Learning
+  - Fermi-Hubbard Model
+  - Molecular Hamiltonians
+preferred-citation:
+  type: conference-paper
+  title: "Revisiting Quantum Autoencoders: How Close Do Trained Circuits Get to the Compression Limit?"
+  authors:
+    - given-names: Sweta
+    - family-names: Chougule
+      given-names: Akanksha
+    - family-names: "K. S. V."
+      given-names: Anurag
+    - family-names: Solium
+      given-names: Raghavan
+  collection-title: "Symposium on Quantum Science and Technology (SQST), COMSNETS 2027"
+  publisher:
+    name: IEEE
+  year: 2027

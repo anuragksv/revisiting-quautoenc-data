@@ -1,0 +1,73 @@
+2026-11-01T12:04:20 INFO    qae.sweep | force: re-finalising every config from this run (per-run checkpoints reused)
+2026-11-01T12:04:20 INFO    qae.sweep | sweep: 28 config(s), 84 job(s) across 12 worker(s) (resumed 0 config(s))
+2026-11-01T12:04:35 INFO    qae.sweep | finalised h2:B:3: -log10(1-C2)train=14.21  best_seed=20250218  validation=PASS
+2026-11-01T12:04:44 INFO    qae.sweep | finalised h2:B:2: -log10(1-C2)train=14.57  best_seed=20250219  validation=PASS
+2026-11-01T12:04:56 INFO    qae.sweep | finalised h2:B:1: -log10(1-C2)train=15.05  best_seed=20250219  validation=PASS
+2026-11-01T12:06:02 INFO    qae.sweep | finalised h2:A:3: -log10(1-C2)train=13.47  best_seed=20250218  validation=PASS
+2026-11-01T12:06:38 INFO    qae.sweep | finalised h2:A:1: -log10(1-C2)train=13.06  best_seed=20250218  validation=PASS
+2026-11-01T12:06:39 INFO    qae.sweep | finalised hubbard_2x1:A:3: -log10(1-C2)train=11.58  best_seed=20250217  validation=PASS
+2026-11-01T12:06:46 INFO    qae.sweep | finalised h2:A:2: -log10(1-C2)train=13.86  best_seed=20250218  validation=PASS
+2026-11-01T12:07:06 INFO    qae.sweep | finalised hubbard_2x1:B:3: -log10(1-C2)train=13.68  best_seed=20250217  validation=PASS
+2026-11-01T12:07:55 INFO    qae.sweep | finalised hubbard_2x1:B:2: -log10(1-C2)train=11.01  best_seed=20250219  validation=PASS
+2026-11-01T12:08:27 INFO    qae.sweep | finalised hubbard_2x1:B:1: -log10(1-C2)train=12.77  best_seed=20250218  validation=PASS
+2026-11-01T12:08:53 INFO    qae.sweep | finalised hubbard_2x1:A:2: -log10(1-C2)train=11.05  best_seed=20250219  validation=PASS
+2026-11-01T12:12:53 INFO    qae.sweep | finalised hubbard_2x1:A:1: -log10(1-C2)train=9.68  best_seed=20250217  validation=PASS
+2026-11-01T12:38:01 INFO    qae.sweep | finalised h4:B:7: -log10(1-C2)train=12.26  best_seed=20250217  validation=PASS
+2026-11-01T12:48:16 INFO    qae.sweep | finalised h4:B:6: -log10(1-C2)train=12.42  best_seed=20250219  validation=PASS
+2026-11-01T12:49:16 INFO    qae.sweep | finalised h4:A:7: -log10(1-C2)train=12.24  best_seed=20250217  validation=PASS
+2026-11-01T13:16:41 INFO    qae.sweep | finalised h4:B:3: -log10(1-C2)train=2.48  best_seed=20250217  validation=PASS
+2026-11-01T13:51:23 INFO    qae.sweep | finalised hubbard_2x2:A:7: -log10(1-C2)train=13.93  best_seed=20250219  validation=PASS
+2026-11-01T13:52:46 INFO    qae.sweep | finalised h4:B:1: -log10(1-C2)train=1.77  best_seed=20250219  validation=PASS
+2026-11-01T15:15:27 INFO    qae.sweep | finalised hubbard_2x2:A:6: -log10(1-C2)train=11.08  best_seed=20250219  validation=PASS
+2026-11-01T16:07:47 INFO    qae.sweep | finalised h4:A:6: -log10(1-C2)train=2.20  best_seed=20250218  validation=PASS
+2026-11-01T17:37:25 INFO    qae.sweep | finalised hubbard_2x2:B:7: -log10(1-C2)train=12.53  best_seed=20250218  validation=PASS
+2026-11-01T19:52:48 INFO    qae.sweep | finalised hubbard_2x2:B:6: -log10(1-C2)train=2.44  best_seed=20250217  validation=PASS
+2026-11-01T21:51:09 INFO    qae.sweep | finalised h4:A:1: -log10(1-C2)train=1.89  best_seed=20250219  validation=PASS
+2026-11-01T21:52:48 INFO    qae.sweep | finalised hubbard_2x2:B:2: -log10(1-C2)train=2.16  best_seed=20250219  validation=PASS
+2026-11-01T21:58:48 INFO    qae.sweep | finalised h4:A:3: -log10(1-C2)train=2.57  best_seed=20250219  validation=PASS
+2026-11-01T22:13:42 INFO    qae.sweep | finalised hubbard_2x2:B:1: -log10(1-C2)train=2.58  best_seed=20250217  validation=PASS
+2026-11-02T00:04:59 INFO    qae.sweep | finalised hubbard_2x2:A:2: -log10(1-C2)train=3.87  best_seed=20250219  validation=PASS
+2026-11-02T01:34:01 INFO    qae.sweep | finalised hubbard_2x2:A:1: -log10(1-C2)train=4.85  best_seed=20250219  validation=PASS
+2026-11-02T01:34:02 INFO    qae.sweep | sweep complete: 28/28 configs finalised, 0 job error(s)
+2026-11-02T01:34:02 INFO    qae.sweep | chain: running 04_results.py --results-root <repo_root>/results
+=== 04_results: aggregated 28 canonical config(s) ===
+  table -> <repo_root>/results/tables/tab_stats_all.csv
+  latex -> <repo_root>/results/tables/tab_stats.tex
+  figure -> <repo_root>/results/figures/fig_input_ensemble_spectra.pdf
+  figure -> <repo_root>/results/figures/fig_input_fidelity.pdf
+  figure -> <repo_root>/results/figures/fig_cross_system_paper_comparison.pdf
+2026-11-02T01:34:09 INFO    qae.sweep | chain: 04_results.py exited with code 0
+2026-11-02T01:34:09 INFO    qae.sweep | chain: running 05_review.py --results-root <repo_root>/results
+=== 05_review: independent re-derivation vs metrics.json ===
+  [PASS] h2/A_4to1: re-derived -log10(1-C2) train = 13.06 (max |Δ| vs metrics = 1.01e-03)
+  [PASS] h2/A_4to2: re-derived -log10(1-C2) train = 13.88 (max |Δ| vs metrics = 3.01e-02)
+  [PASS] h2/A_4to3: re-derived -log10(1-C2) train = 13.47 (max |Δ| vs metrics = 1.47e-02)
+  [PASS] h2/B_4to1: re-derived -log10(1-C2) train = 15.05 (max |Δ| vs metrics = 2.49e-01)
+  [PASS] h2/B_4to2: re-derived -log10(1-C2) train = 14.75 (max |Δ| vs metrics = 2.89e-01)
+  [PASS] h2/B_4to3: re-derived -log10(1-C2) train = 14.21 (max |Δ| vs metrics = 5.72e-02)
+  [PASS] h4/A_8to1: re-derived -log10(1-C2) train = 1.89 (max |Δ| vs metrics = 9.24e-14)
+  [PASS] h4/A_8to3: re-derived -log10(1-C2) train = 2.57 (max |Δ| vs metrics = 9.64e-14)
+  [PASS] h4/A_8to6: re-derived -log10(1-C2) train = 2.20 (max |Δ| vs metrics = 6.55e-14)
+  [PASS] h4/A_8to7: re-derived -log10(1-C2) train = 12.23 (max |Δ| vs metrics = 3.00e-04)
+  [PASS] h4/B_8to1: re-derived -log10(1-C2) train = 1.77 (max |Δ| vs metrics = 3.64e-13)
+  [PASS] h4/B_8to3: re-derived -log10(1-C2) train = 2.48 (max |Δ| vs metrics = 5.80e-13)
+  [PASS] h4/B_8to6: re-derived -log10(1-C2) train = 12.41 (max |Δ| vs metrics = 3.53e-03)
+  [PASS] h4/B_8to7: re-derived -log10(1-C2) train = 12.26 (max |Δ| vs metrics = 1.53e-03)
+  [PASS] hubbard_2x1/A_4to1: re-derived -log10(1-C2) train = 9.68 (max |Δ| vs metrics = 1.31e-06)
+  [PASS] hubbard_2x1/A_4to2: re-derived -log10(1-C2) train = 11.05 (max |Δ| vs metrics = 3.28e-05)
+  [PASS] hubbard_2x1/A_4to3: re-derived -log10(1-C2) train = 11.58 (max |Δ| vs metrics = 3.99e-05)
+  [PASS] hubbard_2x1/B_4to1: re-derived -log10(1-C2) train = 12.77 (max |Δ| vs metrics = 1.06e-03)
+  [PASS] hubbard_2x1/B_4to2: re-derived -log10(1-C2) train = 11.01 (max |Δ| vs metrics = 4.13e-05)
+  [PASS] hubbard_2x1/B_4to3: re-derived -log10(1-C2) train = 13.69 (max |Δ| vs metrics = 1.95e-02)
+  [PASS] hubbard_2x2/A_8to1: re-derived -log10(1-C2) train = 4.85 (max |Δ| vs metrics = 1.05e-11)
+  [PASS] hubbard_2x2/A_8to2: re-derived -log10(1-C2) train = 3.87 (max |Δ| vs metrics = 9.15e-13)
+  [PASS] hubbard_2x2/A_8to6: re-derived -log10(1-C2) train = 11.08 (max |Δ| vs metrics = 2.89e-05)
+  [PASS] hubbard_2x2/A_8to7: re-derived -log10(1-C2) train = 13.90 (max |Δ| vs metrics = 2.84e-02)
+  [PASS] hubbard_2x2/B_8to1: re-derived -log10(1-C2) train = 2.58 (max |Δ| vs metrics = 5.28e-14)
+  [PASS] hubbard_2x2/B_8to2: re-derived -log10(1-C2) train = 2.16 (max |Δ| vs metrics = 6.51e-14)
+  [PASS] hubbard_2x2/B_8to6: re-derived -log10(1-C2) train = 2.44 (max |Δ| vs metrics = 5.28e-14)
+  [PASS] hubbard_2x2/B_8to7: re-derived -log10(1-C2) train = 12.53 (max |Δ| vs metrics = 1.55e-03)
+
+  report -> <repo_root>/results/tables/review_report.json
+  28/28 config(s) agree with metrics.json -> ALL PASS
+2026-11-02T01:34:40 INFO    qae.sweep | chain: 05_review.py exited with code 0

@@ -1,0 +1,77 @@
+{
+  "config": {
+    "system": "h2",
+    "circuit": "A",
+    "compression": "4->3",
+    "n_orbitals": 4,
+    "n_latent": 3,
+    "k_trash": 1
+  },
+  "overall": "PASS",
+  "gating_checks": [
+    "input_integrity",
+    "ansatz",
+    "dual_cost",
+    "ideal_encoder",
+    "trained_vs_ideal"
+  ],
+  "information_floor_all": 1,
+  "neg_log10_energy_mae_train": 13.527807498220502,
+  "checks": {
+    "input_integrity": {
+      "pass": true,
+      "shapes_ok": true,
+      "split_ok": true,
+      "n_train": 6,
+      "n_test": 44,
+      "max_norm_err": 3.3306690738754696e-16,
+      "train_grid_max_err": 0.0,
+      "test_grid_max_err": 0.0,
+      "max_state_prep_err": 2.1556631856153973e-15,
+      "max_hermiticity_err": 0.0,
+      "max_ground_energy_residual": 1.3348671786163112e-15
+    },
+    "ansatz": {
+      "pass": true,
+      "unitarity_err": 7.53094253002993e-15,
+      "fast_vs_reference_err": 5.266250202865052e-16,
+      "n_params": 90,
+      "param_count_ok": true,
+      "param_min": 0.0,
+      "param_max": 12.566370614359172,
+      "bounds_ok": true,
+      "ideal_energy_reconstruction_err": 1.5543122344752192e-15,
+      "energy_reconstruction_checked": true
+    },
+    "dual_cost": {
+      "pass": true,
+      "n_states": 6,
+      "c2_max_diff": 5.551115123125783e-16,
+      "c1_max_diff": 1.1102230246251565e-15
+    },
+    "ideal_encoder": {
+      "pass": true,
+      "rank_all": 2,
+      "lossless_feasible": true,
+      "unitarity_err": 1.9980426379664025e-15,
+      "max_1_minus_c2": 4.440892098500626e-16
+    },
+    "trained_vs_ideal": {
+      "pass": true,
+      "trained_c2_train": 0.9999999999999661,
+      "ky_fan_ceiling": 0.9999999999999998,
+      "neg_log10_1_minus_ceiling": 15.653559774527022,
+      "gap_to_ceiling": 3.3639757646142243e-14,
+      "reached_lossless": true
+    },
+    "trained_vs_paper": {
+      "pass": true,
+      "kind": "table2",
+      "paper_table2_c2": null,
+      "ours_neg_log10_1_minus_c2_train": 13.470289930844217,
+      "delta": null,
+      "verdict": "NA (extension)",
+      "informational": true
+    }
+  }
+}
